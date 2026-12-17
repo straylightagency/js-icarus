@@ -1,0 +1,41 @@
+{
+  "name": "@straylightagency/icarus-vue",
+  "version": "1.0.0",
+  "description": "A lightweight JavaScript page transition library.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": false,
+  "dependencies": {
+    "@straylightagency/icarus": "1.0.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "keywords": [
+    "page-transitions",
+    "page-navigation",
+    "smooth-transitions",
+    "spa",
+    "vue"
+  ],
+  "author": "Anthony Pauwels (anthony@straylightagency.be)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/straylightagency/js-icarus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/straylightagency/js-icarus/issues"
+  },
+  "homepage": "https://github.com/straylightagency/js-icarus#readme"
+}
