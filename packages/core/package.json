@@ -20,11 +20,10 @@
   },
   "devDependencies": {},
   "keywords": [
-    "smooth-scroll",
-    "smooth-scrolling",
-    "scroll",
-    "scrolling",
-    "animation",
+    "page-transitions",
+    "page-navigation",
+    "smooth-transitions",
+    "spa",
     "browser"
   ],
   "author": "Anthony Pauwels (anthony@straylightagency.be)",

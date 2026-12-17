@@ -26,6 +26,7 @@
     "page-navigation",
     "smooth-transitions",
     "spa",
+    "browser",
     "vue"
   ],
   "author": "Anthony Pauwels (anthony@straylightagency.be)",
