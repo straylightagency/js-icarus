@@ -18,7 +18,6 @@
   "dependencies": {
     "@straylightagency/utils": "^1.1.0"
   },
-  "devDependencies": {},
   "keywords": [
     "page-transitions",
     "page-navigation",
